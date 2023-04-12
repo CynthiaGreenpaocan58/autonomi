@@ -12,7 +12,11 @@ pub mod address;
 pub mod authority;
 /// Chunk type.
 pub mod chunk;
+/// Dbc genesis creation.
+pub mod dbc_genesis;
 /// Errors.
 pub mod error;
 /// Register type.
 pub mod register;
+/// A wallet for network tokens.
+pub mod wallet;
