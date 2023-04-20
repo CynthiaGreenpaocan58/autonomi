@@ -9,17 +9,7 @@
 /// Messages types
 pub mod messages;
 
-/// Client handling of token transfers.
-pub mod client_transfers;
 /// Dbc genesis creation.
 pub mod dbc_genesis;
 /// Errors.
 pub mod error;
-/// Types related to transfer fees.
-pub mod fees;
-/// Node handling of token transfers.
-pub mod node_transfers;
-/// Storage for spends, chunks and registers.
-pub mod storage;
-/// A wallet for network tokens.
-pub mod wallet;
