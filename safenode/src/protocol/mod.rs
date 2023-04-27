@@ -10,3 +10,5 @@
 pub mod error;
 /// Messages types
 pub mod messages;
+/// Storage types for spends, chunks and registers.
+pub mod storage;
