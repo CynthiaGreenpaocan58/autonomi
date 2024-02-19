@@ -12,10 +12,20 @@ syntax = "proto3";
 // Package name
 package safenode_manager_proto;
 
-// Restart the safenode app
-message RestartRequest {
-    uint64 delay_millis = 1;
-  }
+message NodeProcessRestartRequest {
+    bytes peer_id = 1;
+    bool preserve_peer_id = 2;
+    uint64 delay_millis = 3;
+    string local_node_registry_path = 4;
+}
   
-  message RestartResponse {}
+message NodeProcessRestartResponse {}
+
+message NodeServiceRestartRequest {
+    bytes peer_id = 1;
+    bool preserve_peer_id = 2;
+    uint64 delay_millis = 3;
+}
+  
+message NodeServiceRestartResponse {}
   
