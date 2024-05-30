@@ -14,6 +14,7 @@ pub mod mode;
 pub mod style;
 pub mod tui;
 pub mod utils;
+pub mod widgets;
 
 #[macro_use]
 extern crate tracing;
