@@ -10,8 +10,8 @@ use super::super::utils::centered_rect_fixed;
 use super::super::Component;
 use crate::{
     action::{Action, OptionsActions},
-    components::status,
     mode::{InputMode, Scene},
+    node_mgmt,
     style::{clear_area, EUCALYPTUS, GHOST_WHITE, LIGHT_PERIWINKLE, VIVID_SKY_BLUE},
 };
 use color_eyre::Result;
@@ -139,9 +139,9 @@ impl Component for UpgradeNodesPopUp {
             Line::from(Span::styled(
                 format!(
                     "Upgrade time ~ {:.1?} mins ({:?} nodes * {:?} secs)",
-                    self.nodes_to_start * (status::FIXED_INTERVAL / 1_000) as usize / 60,
+                    self.nodes_to_start * (node_mgmt::FIXED_INTERVAL / 1_000) as usize / 60,
                     self.nodes_to_start,
-                    status::FIXED_INTERVAL / 1_000,
+                    node_mgmt::FIXED_INTERVAL / 1_000,
                 ),
                 Style::default().fg(LIGHT_PERIWINKLE),
             )),
