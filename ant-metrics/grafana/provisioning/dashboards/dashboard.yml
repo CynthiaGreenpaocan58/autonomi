@@ -9,3 +9,4 @@ providers:
   editable: true
   options:
     path: /etc/grafana/provisioning/dashboards
+# Update: 2025-10-10
