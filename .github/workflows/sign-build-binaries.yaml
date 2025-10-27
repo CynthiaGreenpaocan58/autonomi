@@ -296,7 +296,7 @@ jobs:
           }
 
       - name: Upload signed artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: autonomi-signed-exes
           path: ${{ runner.workspace }}\dist\*.exe
@@ -304,7 +304,7 @@ jobs:
 
       - name: Upload signing logs (on failure)
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: signing-logs
           path: ${{ github.workspace }}\smctl-signing.log
